@@ -99,7 +99,7 @@
     "updated": "2026-12-11",
     "method": "三個指數（台灣加權、費城半導體、標普 500）等權平均；收盤低於 MA60 +25、MA20 低於 MA60 +20、RSI14<40 +20、MACD 柱狀體<0 +20、20 日動能<0 +15。至少 2 個有效指數才計分。"
   },
-  "updated": "2026-12-12 15:01",
+  "updated": "2026-12-12 20:17",
   "update_status": "success",
   "successful_items": 10,
   "waiting_items": 0,
