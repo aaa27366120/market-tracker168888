@@ -99,7 +99,7 @@
     "updated": "2026-12-24",
     "method": "三個指數（台灣加權、費城半導體、標普 500）等權平均；收盤低於 MA60 +25、MA20 低於 MA60 +20、RSI14<40 +20、MACD 柱狀體<0 +20、20 日動能<0 +15。至少 2 個有效指數才計分。"
   },
-  "updated": "2026-12-25 23:38",
+  "updated": "2026-12-26 03:44",
   "update_status": "success",
   "successful_items": 10,
   "waiting_items": 0,
@@ -237,7 +237,7 @@
         "diff_pct": 0.0,
         "date": "2026-12-24"
       },
-      "close_status": "failed",
+      "close_status": "pending",
       "close_checked_at": "2026-12-25 23:38",
       "close_status_note": "證交所當日正式收盤資料尚未取得；目前保留最後成功資料（2026-12-24）",
       "live_status": "close_pending",
@@ -562,7 +562,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 23:38",
+      "checked_at": "2026-12-26 03:44",
       "session": "休市或無新資料",
       "session_class": "closed",
       "links": {
@@ -695,7 +695,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 23:38",
+      "checked_at": "2026-12-26 03:44",
       "session": "休市或無新資料",
       "session_class": "closed",
       "links": {
@@ -828,7 +828,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 23:38",
+      "checked_at": "2026-12-26 03:44",
       "session": "休市或無新資料",
       "session_class": "closed",
       "links": {
@@ -961,7 +961,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 23:38",
+      "checked_at": "2026-12-26 03:44",
       "session": "休市或無新資料",
       "session_class": "closed",
       "links": {
@@ -1094,7 +1094,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 23:38",
+      "checked_at": "2026-12-26 03:44",
       "session": "交易中",
       "session_class": "open",
       "links": {
@@ -1227,7 +1227,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 23:38",
+      "checked_at": "2026-12-26 03:44",
       "session": "交易中",
       "session_class": "open",
       "links": {
@@ -1239,12 +1239,12 @@
       "sym": "TWD=X",
       "name": "美元兌台幣",
       "date": "2026-12-25",
-      "close": 32.99,
-      "chg": -0.2,
+      "close": 32.98,
+      "chg": -0.21,
       "support": 31.7,
-      "dist": 4.1,
+      "dist": 4.0,
       "ma60": 32.71,
-      "vs_ma60": 0.9,
+      "vs_ma60": 0.8,
       "vol_ratio": null,
       "volume": null,
       "volume_unit": "",
@@ -1314,7 +1314,7 @@
         33.02,
         33.08,
         33.05,
-        32.99
+        32.98
       ],
       "stale": false,
       "source": "Yahoo Finance",
@@ -1325,28 +1325,28 @@
         "status": "success",
         "daily": {
           "trend": "轉弱觀察",
-          "close": 32.99,
+          "close": 32.98,
           "fast_ma": 33.01,
           "slow_ma": 32.71,
           "bars": 260
         },
         "weekly": {
           "trend": "多頭",
-          "close": 32.99,
+          "close": 32.98,
           "fast_ma": 32.79,
           "slow_ma": 32.35,
           "bars": 53
         },
         "monthly": {
           "trend": "多頭",
-          "close": 32.99,
+          "close": 32.98,
           "fast_ma": 32.85,
           "slow_ma": 32.4,
           "bars": 13
         },
-        "rsi14": 51.3,
+        "rsi14": 51.0,
         "macd": {
-          "line": 0.063,
+          "line": 0.062,
           "signal": 0.081,
           "histogram": -0.019,
           "direction": "偏空"
@@ -1354,13 +1354,13 @@
         "ma20": 33.01,
         "ma60": 32.71,
         "ma120": 32.34,
-        "momentum20": 0.22,
+        "momentum20": 0.2,
         "bars": 260
       },
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-25",
-      "checked_at": "2026-12-25 23:38",
+      "checked_at": "2026-12-26 03:44",
       "session": "交易中",
       "session_class": "open",
       "links": {
