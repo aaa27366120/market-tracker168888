@@ -37,14 +37,17 @@
         "momentum20": -2.84,
         "stale": false,
         "source": "證交所官方收盤（FMTQIK）",
-        "intraday": true,
+        "intraday": false,
         "technical_date": null,
         "ma20": 38930.89,
         "ma60": 42644.99,
         "vs_ma20": -2.3,
         "vs_ma60": -10.8,
         "crosscheck": {
-          "status": "pending"
+          "status": "ok",
+          "official": 38040.02,
+          "diff_pct": 0.0,
+          "date": "2026-12-24"
         }
       },
       {
@@ -92,11 +95,11 @@
         "crosscheck": null
       }
     ],
-    "includes_intraday": true,
+    "includes_intraday": false,
     "updated": "2026-12-24",
     "method": "三個指數（台灣加權、費城半導體、標普 500）等權平均；收盤低於 MA60 +25、MA20 低於 MA60 +20、RSI14<40 +20、MACD 柱狀體<0 +20、20 日動能<0 +15。至少 2 個有效指數才計分。"
   },
-  "updated": "2026-12-25 11:00",
+  "updated": "2026-12-25 13:47",
   "update_status": "success",
   "successful_items": 10,
   "waiting_items": 0,
@@ -112,11 +115,11 @@
       "dist": 9.2,
       "ma60": 42644.99,
       "vs_ma60": -10.8,
-      "vol_ratio": null,
-      "volume": null,
-      "volume_unit": "",
-      "volume_note": "",
-      "volume_status": "盤中不顯示",
+      "vol_ratio": 0.75,
+      "volume": 5864.9,
+      "volume_unit": "億元",
+      "volume_note": "證交所每日市場成交資訊口徑",
+      "volume_status": "有效",
       "drawdown": 23.6,
       "drawdown_status": "回落超過 15%（回落觀察）",
       "text": "距近 60 日支撐尚遠",
@@ -224,19 +227,19 @@
         "momentum20": -2.84,
         "bars": 242
       },
-      "captured_open": true,
+      "captured_open": false,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 11:00",
+      "checked_at": "2026-12-25 13:47",
       "crosscheck": {
-        "status": "pending"
+        "status": "ok",
+        "official": 38040.02,
+        "diff_pct": 0.0,
+        "date": "2026-12-24"
       },
       "close_status": "pending",
       "close_checked_at": null,
-      "live_status": "休市或無新資料",
-      "live_error": "",
-      "live_checked_at": "2026-12-25 11:00",
-      "session": "休市或無新資料",
+      "session": "已收盤",
       "session_class": "closed",
       "links": {
         "yahoo": "https://tw.stock.yahoo.com/quote/%5ETWII",
@@ -1089,7 +1092,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 11:00",
+      "checked_at": "2026-12-25 13:47",
       "session": "交易中",
       "session_class": "open",
       "links": {
@@ -1222,7 +1225,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 11:00",
+      "checked_at": "2026-12-25 13:47",
       "session": "交易中",
       "session_class": "open",
       "links": {
@@ -1234,12 +1237,12 @@
       "sym": "TWD=X",
       "name": "美元兌台幣",
       "date": "2026-12-25",
-      "close": 32.98,
-      "chg": -0.21,
+      "close": 32.99,
+      "chg": -0.19,
       "support": 31.7,
-      "dist": 4.0,
+      "dist": 4.1,
       "ma60": 32.71,
-      "vs_ma60": 0.8,
+      "vs_ma60": 0.9,
       "vol_ratio": null,
       "volume": null,
       "volume_unit": "",
@@ -1309,7 +1312,7 @@
         33.02,
         33.08,
         33.05,
-        32.98
+        32.99
       ],
       "stale": false,
       "source": "Yahoo Finance",
@@ -1320,28 +1323,28 @@
         "status": "success",
         "daily": {
           "trend": "轉弱觀察",
-          "close": 32.98,
+          "close": 32.99,
           "fast_ma": 33.01,
           "slow_ma": 32.71,
           "bars": 260
         },
         "weekly": {
           "trend": "多頭",
-          "close": 32.98,
+          "close": 32.99,
           "fast_ma": 32.79,
           "slow_ma": 32.35,
           "bars": 53
         },
         "monthly": {
           "trend": "多頭",
-          "close": 32.98,
+          "close": 32.99,
           "fast_ma": 32.85,
           "slow_ma": 32.4,
           "bars": 13
         },
-        "rsi14": 50.9,
+        "rsi14": 51.4,
         "macd": {
-          "line": 0.062,
+          "line": 0.063,
           "signal": 0.081,
           "histogram": -0.019,
           "direction": "偏空"
@@ -1349,13 +1352,13 @@
         "ma20": 33.01,
         "ma60": 32.71,
         "ma120": 32.34,
-        "momentum20": 0.2,
+        "momentum20": 0.22,
         "bars": 260
       },
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-25",
-      "checked_at": "2026-12-25 11:00",
+      "checked_at": "2026-12-25 13:47",
       "session": "交易中",
       "session_class": "open",
       "links": {
