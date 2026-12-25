@@ -99,7 +99,7 @@
     "updated": "2026-12-24",
     "method": "三個指數（台灣加權、費城半導體、標普 500）等權平均；收盤低於 MA60 +25、MA20 低於 MA60 +20、RSI14<40 +20、MACD 柱狀體<0 +20、20 日動能<0 +15。至少 2 個有效指數才計分。"
   },
-  "updated": "2026-12-25 13:47",
+  "updated": "2026-12-25 15:34",
   "update_status": "success",
   "successful_items": 10,
   "waiting_items": 0,
@@ -116,7 +116,7 @@
       "ma60": 42644.99,
       "vs_ma60": -10.8,
       "vol_ratio": 0.75,
-      "volume": 5864.9,
+      "volume": 5882.9,
       "volume_unit": "億元",
       "volume_note": "證交所每日市場成交資訊口徑",
       "volume_status": "有效",
@@ -230,15 +230,17 @@
       "captured_open": false,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 13:47",
+      "checked_at": "2026-12-25 15:34",
       "crosscheck": {
         "status": "ok",
         "official": 38040.02,
         "diff_pct": 0.0,
         "date": "2026-12-24"
       },
-      "close_status": "pending",
-      "close_checked_at": null,
+      "close_status": "failed",
+      "close_checked_at": "2026-12-25 15:34",
+      "close_status_note": "證交所當日正式收盤資料尚未取得；目前保留最後成功資料（2026-12-24）",
+      "live_status": "close_pending",
       "session": "已收盤",
       "session_class": "closed",
       "links": {
@@ -416,8 +418,8 @@
       "contract_note": "2026-12-17 起近月改為 202701 合約；換月前的價格已依 2026-12-16 兩合約價差（+166 點）調整，支撐與走勢圖為連續序列。",
       "price_source": "期交所官方・夜盤",
       "price_time": "2026-12-24",
-      "session": "最近夜盤收盤",
-      "session_class": "closed",
+      "session": "夜盤時段",
+      "session_class": "open",
       "last_success_date": "2026-12-24",
       "data_status": "success",
       "status_label": "最新",
@@ -1092,7 +1094,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 13:47",
+      "checked_at": "2026-12-25 15:34",
       "session": "交易中",
       "session_class": "open",
       "links": {
@@ -1225,7 +1227,7 @@
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-24",
-      "checked_at": "2026-12-25 13:47",
+      "checked_at": "2026-12-25 15:34",
       "session": "交易中",
       "session_class": "open",
       "links": {
@@ -1237,12 +1239,12 @@
       "sym": "TWD=X",
       "name": "美元兌台幣",
       "date": "2026-12-25",
-      "close": 32.99,
-      "chg": -0.19,
+      "close": 32.98,
+      "chg": -0.21,
       "support": 31.7,
-      "dist": 4.1,
+      "dist": 4.0,
       "ma60": 32.71,
-      "vs_ma60": 0.9,
+      "vs_ma60": 0.8,
       "vol_ratio": null,
       "volume": null,
       "volume_unit": "",
@@ -1312,7 +1314,7 @@
         33.02,
         33.08,
         33.05,
-        32.99
+        32.98
       ],
       "stale": false,
       "source": "Yahoo Finance",
@@ -1323,28 +1325,28 @@
         "status": "success",
         "daily": {
           "trend": "轉弱觀察",
-          "close": 32.99,
+          "close": 32.98,
           "fast_ma": 33.01,
           "slow_ma": 32.71,
           "bars": 260
         },
         "weekly": {
           "trend": "多頭",
-          "close": 32.99,
+          "close": 32.98,
           "fast_ma": 32.79,
           "slow_ma": 32.35,
           "bars": 53
         },
         "monthly": {
           "trend": "多頭",
-          "close": 32.99,
+          "close": 32.98,
           "fast_ma": 32.85,
           "slow_ma": 32.4,
           "bars": 13
         },
-        "rsi14": 51.4,
+        "rsi14": 50.9,
         "macd": {
-          "line": 0.063,
+          "line": 0.062,
           "signal": 0.081,
           "histogram": -0.019,
           "direction": "偏空"
@@ -1352,13 +1354,13 @@
         "ma20": 33.01,
         "ma60": 32.71,
         "ma120": 32.34,
-        "momentum20": 0.22,
+        "momentum20": 0.2,
         "bars": 260
       },
       "captured_open": true,
       "data_status": "success",
       "last_success_date": "2026-12-25",
-      "checked_at": "2026-12-25 13:47",
+      "checked_at": "2026-12-25 15:34",
       "session": "交易中",
       "session_class": "open",
       "links": {
@@ -1453,12 +1455,12 @@
     "status": "success",
     "message": "最新抓取成功",
     "source_date": "2026-12-24",
-    "checked_at": "2026-12-24 15:17"
+    "checked_at": "2026-12-25 15:34"
   },
   "turnover": {
     "date": "2026-12-24",
-    "amount_yi": 5864.9,
-    "ratio": 0.7501837775433559,
+    "amount_yi": 5882.9,
+    "ratio": 0.7524930513259341,
     "index_close": 38040.02,
     "previous_index_close": 37271.13,
     "source": "證交所 FMTQIK"
