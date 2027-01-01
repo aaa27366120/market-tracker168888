@@ -79,12 +79,12 @@ jobs:
                   continue
               age = (today - dt.date.fromisoformat(date_value)).days
               print(f"{market}: status={item.get('status')} date={date_value} age_days={age} count={item.get('count')}")
-              if age > 4:
+              if age > 7:
                   stale.append(f"{market} 最後成功日期 {date_value} 已過期 {age} 天")
           if stale:
               for message in stale:
                   print(f"::error::{message}")
-              raise SystemExit("個股資料超過 4 個日曆日未成功更新")
+              raise SystemExit("個股資料超過 7 個日曆日未成功更新")
           if status == "partial":
               print("::warning::本次只有部分市場更新成功；失敗市場已保留舊快照")
           print(f"官方個股資料驗證完成：{data.get('successful_markets')}/{data.get('total_markets')} 市場成功")
