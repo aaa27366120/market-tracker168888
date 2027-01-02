@@ -99,7 +99,7 @@
     "updated": "2026-12-31",
     "method": "三個指數（台灣加權、費城半導體、標普 500）等權平均；收盤低於 MA60 +25、MA20 低於 MA60 +20、RSI14<40 +20、MACD 柱狀體<0 +20、20 日動能<0 +15。至少 2 個有效指數才計分。"
   },
-  "updated": "2027-01-02 10:37",
+  "updated": "2027-01-02 11:22",
   "update_status": "partial",
   "successful_items": 8,
   "waiting_items": 0,
@@ -336,11 +336,11 @@
       "status_note": "期交所連線或解析失敗，顯示上一筆資料（2026-12-30）。",
       "expected_date": "2026-12-31",
       "days_behind": 1,
-      "checked_at": "2027-01-02 10:37",
+      "checked_at": "2027-01-02 11:22",
       "checked_this_run": true,
-      "fail_streak": 8,
+      "fail_streak": 9,
       "publish_note": "官方資料於下一個交易日公布，非即時報價",
-      "fetch_error": "期交所回應處理失敗：HTTPError: 403 Client Error: Forbidden for url: https://openapi.taifex.com.tw/v1/DailyMarketReportFut；HTTP 403；Content-Type=text/html; charset=UTF-8；回應位元組數=4546；回應開頭：<!DOCTYPE html> / <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![end",
+      "fetch_error": "期交所回應處理失敗：HTTPError: 403 Client Error: Forbidden for url: https://openapi.taifex.com.tw/v1/DailyMarketReportFut；HTTP 403；Content-Type=text/html; charset=UTF-8；回應位元組數=4549；回應開頭：<!DOCTYPE html> / <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![end",
       "text": "期交所連線或解析失敗，顯示上一筆資料（2026-12-30）。",
       "links": {
         "cmoney_day": "https://www.cmoney.tw/forum/futures/TXF1"
@@ -433,11 +433,11 @@
       "status_note": "期交所連線或解析失敗，顯示上一筆資料（2026-12-30）。",
       "expected_date": "2026-12-31",
       "days_behind": 1,
-      "checked_at": "2027-01-02 10:37",
+      "checked_at": "2027-01-02 11:22",
       "checked_this_run": true,
-      "fail_streak": 8,
+      "fail_streak": 9,
       "publish_note": "官方資料於下一個交易日公布，非即時報價",
-      "fetch_error": "期交所回應處理失敗：HTTPError: 403 Client Error: Forbidden for url: https://openapi.taifex.com.tw/v1/DailyMarketReportFut；HTTP 403；Content-Type=text/html; charset=UTF-8；回應位元組數=4546；回應開頭：<!DOCTYPE html> / <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![end",
+      "fetch_error": "期交所回應處理失敗：HTTPError: 403 Client Error: Forbidden for url: https://openapi.taifex.com.tw/v1/DailyMarketReportFut；HTTP 403；Content-Type=text/html; charset=UTF-8；回應位元組數=4549；回應開頭：<!DOCTYPE html> / <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> / <!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![end",
       "text": "期交所連線或解析失敗，顯示上一筆資料（2026-12-30）。",
       "session_note": "此卡只顯示期交所已公布的最近夜盤資料，不含日盤；依期交所規則，夜盤歸屬「下一個交易日」，例如週一的夜盤資料其實是上週五晚上的交易。",
       "links": {
